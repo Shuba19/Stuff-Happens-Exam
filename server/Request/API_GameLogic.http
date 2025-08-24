@@ -1,0 +1,115 @@
+# Game Logic features
+
+POST http://localhost:3001/login
+Content-Type: application/json
+
+{
+  "username": "shuba2",
+  "password": "pswSecure"
+}
+
+###
+GET http://localhost:3001/deck/1
+###
+POST http://localhost:3001/game
+Content-Type: application/json
+
+{
+  "deckName": "Pokemon"
+}
+###
+GET http://localhost:3001/game/1
+###
+GET http://localhost:3001/game
+###
+GET http://localhost:3001/game/1/history
+###
+GET http://localhost:3001/game/allMatches/history
+###
+POST http://localhost:3001/game/1
+Content-Type: application/json
+
+{
+  "action": {
+  }
+}
+###
+POST http://localhost:3001/game/1
+Content-Type: application/json
+
+{
+  "action": {
+    "s_Card": {
+        "idCard":3
+    }
+  }
+}
+###
+POST http://localhost:3001/game/1
+Content-Type: application/json
+
+{
+  "action": {
+    "r_Card":{
+        "idCard":3
+    },
+    "l_Card": {
+        "idCard":1
+    },
+    "s_Card": {
+        "idCard":2
+    }
+  }
+}
+###
+POST http://localhost:3001/game/1
+Content-Type: application/json
+
+{
+  "action": {
+    "r_Card":{
+        "idCard":4
+    },
+    "s_Card": {
+        "idCard":2
+    }
+  }
+}
+###
+POST http://localhost:3001/game/1
+Content-Type: application/json
+
+{
+  "action": {
+    "l_Card":{
+        "idCard":1
+    },
+    "s_Card": {
+        "idCard":5
+    }
+  }
+}
+
+###
+DELETE http://localhost:3001/game/1
+###
+
+GET http://localhost:3001/anonym/Game
+###
+POST http://localhost:3001/anonym/Game
+Content-Type: application/json
+
+{
+  "action": {
+    "s_Card": {
+      "idCard":11
+    },
+    "r_Card": {
+      "idCard": 13
+    },
+    "l_Card": {
+      "idCard": 9
+    }
+  }
+}
+###

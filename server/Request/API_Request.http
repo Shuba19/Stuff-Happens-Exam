@@ -1,0 +1,103 @@
+
+# API request for user managnement
+POST http://localhost:3001/users
+Content-Type: application/json
+
+{
+  "username": "shubae",
+  "password": "test_shubae"
+}
+###
+POST http://localhost:3001/login
+Content-Type: application/json
+
+{
+  "username": "shubae",
+  "password": "test_shubae"
+}
+//Admin
+###
+POST http://localhost:3001/login
+Content-Type: application/json
+
+{
+  "username": "shuba_admin",
+  "password": "pswSecure"
+}
+###
+GET http://localhost:3001/auth
+###
+POST http://localhost:3001/logout
+###
+GET http://localhost:3001/auth/admin
+
+# API request for deck management
+###
+POST http://localhost:3001/login
+Content-Type: application/json
+
+{
+  "username": "shuba_admin",
+  "password": "pswSecure"
+}
+###
+GET http://localhost:3001/deck
+###
+GET http://localhost:3001/deck/Deck_1
+###
+POST http://localhost:3001/deck
+Content-Type: application/json
+
+{
+  "Name": "Deck_1",
+  "Description": "This is a fake Deck, will be eliminated."
+}
+
+###
+DELETE http://localhost:3001/deck/Deck_1
+###
+PUT http://localhost:3001/deck/Deck_1
+Content-Type: application/json
+
+{
+  "Name": "Deck_Updated",
+  "Description": "This is a fake Deck, will be eliminated. Updated."
+}
+###
+# API request for card management
+###
+POST http://localhost:3001/login
+Content-Type: application/json
+
+{
+  "username": "shuba_admin",
+  "password": "pswSecure"
+}
+###
+GET http://localhost:3001/deck/Deck_1/card
+###
+GET http://localhost:3001/deck/Deck_1/card/Card_1
+###
+POST http://localhost:3001/deck/Deck_1/card
+Content-Type: application/json
+
+{
+  "Name": "Card_1",
+  "Description": "This is a fake Card, will be eliminated.",
+  "cardIndex": 100
+}
+
+###
+DELETE http://localhost:3001/deck/Deck_1/card/Card_1
+###
+PUT http://localhost:3001/deck/Deck_1/card/Card_1
+Content-Type: application/json
+
+{
+  "Name": "Card_1_Updated",
+  "Description": "This is a fake Card, will be eliminated. Updated.",
+  "cardIndex": 100
+}
+###
+DELETE http://localhost:3001/deck/Deck_1/card/Card_1_Updated
+

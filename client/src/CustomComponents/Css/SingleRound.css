@@ -1,0 +1,13 @@
+.single-round-background {
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    width: 100vw;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 80px;
+    overflow-y: auto;
+}

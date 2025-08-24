@@ -1,0 +1,370 @@
+{
+    "user": [
+        {
+            "name": "shuba_admin",
+            "password": "pswSecure",
+            "role": "admin"
+        },
+        {
+            "name": "shuba_admin2",
+            "password": "pswSecure",
+            "role": "admin"
+        },
+        {
+            "name": "shuba",
+            "password": "pswSecure",
+            "role": "user"
+        },
+        {
+            "name": "shuba2",
+            "password": "pswSecure",
+            "role": "user"
+        },
+        {
+            "username": "shubae",
+            "password": "test_shubae",
+            "role": "user"
+        }
+    ],
+    "Deck": [
+        {
+            "Name": "Pokemon",
+            "Description": "Easy deck with Pokemon cards and situation",
+            "Difficulty": "Easy",
+            "Cards": [
+                {
+                    "Name": "Pikachu",
+                    "Description": "You found a flying Pikachu, it is very rare and you can catch it.",
+                    "cardIndex": 8
+                },
+                {
+                    "Name": "Bulbasaur",
+                    "Description": "In a double battle, your bulbasaur accidentally used a poison move on your partner's pokemon, causing it to faint.",
+                    "cardIndex": 40
+                },
+                {
+                    "Name": "Charmander",
+                    "Description": "You encountered a wild Charmander.",
+                    "cardIndex": 10
+                },
+                {
+                    "Name": "Squirtle",
+                    "Description": "It's summer and your squirtle thinks that Water Gun is a fun move to use on you, and your computer.",
+                    "cardIndex": 60
+                },
+                {
+                    "Name": "Chikorita Shiny",
+                    "Description": "Among all three starters, you found a shiny Chikorita.",
+                    "cardIndex": 80
+                },
+                {
+                    "Name": "Beedrill",
+                    "Description": "During a walk during the day, a swarm of Beedrills start chasing you.",
+                    "cardIndex": 85
+                },
+                {
+                    "Name": "Charizard",
+                    "Description": "Charizard 'accidentally' set your house on fire, refuses to look at you.",
+                    "cardIndex": 90
+                },
+                {
+                    "Name": "Item Finder",
+                    "Description": "Using the Item Finder, you found a rare item in the grass.",
+                    "cardIndex": 20
+                },
+                {
+                    "Name": "Last Ball",
+                    "Description": "You are facing Mew, with only one pokeball left, but you manage to catch it.",
+                    "cardIndex": 5
+                },
+                {
+                    "Name": "Master Ball",
+                    "Description": "You mistakenly used a Master Ball to catch a Magikarp.",
+                    "cardIndex": 100
+                },
+                {
+                    "Name": "Metapod",
+                    "Description": "Your last pokemon is Metapod, it only knows Harden.",
+                    "cardIndex": 70
+                },
+                {
+                    "Name": "Normale",
+                    "Description": "In a cemetery, you have only Normal type pokemons.",
+                    "cardIndex": 50
+                },
+                {
+                    "Name": "Ralts Shiny",
+                    "Description": "Wally finds a shiny Ralts in the grass.",
+                    "cardIndex": 95
+                },
+                {
+                    "Name": "Super Rod",
+                    "Description": "During last fishing, you found a Star Piece.",
+                    "cardIndex": 13
+                },
+                {
+                    "Name": "Big Mushroom",
+                    "Description": "You found this mushroom in the forest.",
+                    "cardIndex": 22
+                }
+            ]
+        },
+        {
+            "Name": "Conspiracy Theory",
+            "Description": "A deck with conspiracy theories and 'funny' situations.",
+            "Difficulty": "Hard",
+            "Cards": [
+                {
+                    "Name": "Egyptian Aliens",
+                    "Description": "A crazy man claims that the aliens built the pyramids in Egypt.",
+                    "cardIndex": 10
+                },
+                {
+                    "Name": "Ice Ring",
+                    "Description": "In order to prove that the Earth is not flat, you remain trapped for the rest of your life in the ice Ring.",
+                    "cardIndex": 87
+                },
+                {
+                    "Name": "Pac Man",
+                    "Description": "You betted that pac man effect doesn't exist, you became a Portal player.",
+                    "cardIndex": 60
+                },
+                {
+                    "Name": "Reptilians Coffee Club",
+                    "Description": "You fill a form to join the Reptilians Coffee Club for joking, they convocate you to a meeting.",
+                    "cardIndex": 95
+                },
+                {
+                    "Name": "Alien experiment",
+                    "Description": "It's night, you are just chilling on the grass, when you suddendly see a flash of light, you don't remember anything after that.",
+                    "cardIndex": 99
+                },
+                {
+                    "Name": "Pyramids antennas",
+                    "Description": "Trying to intercept some signals, you receive a sarcophagus.png from an unknown antenna, there are only the pyramids near you.",
+                    "cardIndex": 50
+                },
+                {
+                    "Name": "Neuralink Chip",
+                    "Description": "You apply for Neuralink tests, you end up with a Peppa Pig looping video.",
+                    "cardIndex": 100
+                },
+                {
+                    "Name" : "Center of the Earth",
+                    "Description": "You are convinced that the Earth is hollow, you start digging in your backyard, you end up being in China.",
+                    "cardIndex": 40
+                },
+                {
+                    "Name":"Pidgeons are Spies",
+                    "Description": "You are convinced that pigeons are spies, you start chasing them, you end up in a mental hospital.",
+                    "cardIndex": 55
+                },
+                {
+                    "Name": "Moon is not Real",
+                    "Description": "To prove that moon is not real, you build and launch a rocket, but you finish the fuel before reaching the moon.",
+                    "cardIndex": 77
+                },
+                {
+                    "Name": "Coffe Club Meeting",
+                    "Description": "You are invited to grab a coffee in a secret place, reptilians are there, they are just chill guys.",
+                    "cardIndex": 5
+                },
+                {
+                    "Name" : "Weird Chocolate",
+                    "Description": "Weird green figure knocks on your door, they give you a chocolate bar and leave, wasn't the best chocolate you ever had.",
+                    "cardIndex": 12
+                },
+                {
+                    "Name": "Train Station",
+                    "Description": "While waiting your train, a weird person approaches you and starts talking about the Illuminati, was a weird experience.",
+                    "cardIndex": 52
+                },
+                {
+                    "Name": "Mushrooms",
+                    "Description": "New friend of yours offers you some mushrooms, telling you that are bringed by mushroom people, you eat them, you end up in a hospital.",
+                    "cardIndex": 92
+                },
+                {
+                    "Name": "Flat Earth",
+                    "Description": "You are convinced that the Earth is flat, you start a blog, you end up being banned from every social media.",
+                    "cardIndex": 80
+                },
+                {
+                    "Name" : "Area 51",
+                    "Description" :"You want to discover the secrets of Area 51, you try to enter, you are arrested.",
+                    "cardIndex": 62
+                },
+                {
+                    "Name": "Time Traveler",
+                    "Description": "You meet a person who claims to be a time traveler, you don't believe him, he shows you a picture of your future self.",
+                    "cardIndex": 24
+                },
+                {
+                    "Name": "Lizard People",
+                    "Description": "You are convinced that lizard people are controlling the world, you start a protest, you receive some 'visits'.",
+                    "cardIndex": 88
+                },
+                {
+                    "Name" : "Alien Rock",
+                    "Description" : "During a walk with your friends you get hitted in the head by a rock, your friends keeps telling you that was a ghost",
+                    "cardIndex": 42
+                },
+                {
+                    "Name": "Secret Whispers",
+                    "Description" : "You hear some whispers and a little chit chat in a room, but when you enter there is no one.",
+                    "cardIndex": 81
+                },
+                {
+                    "Name": "Secret Society",
+                    "Description": "You are invited to join a secret society, you accept, you end up in a room with a lot of people wearing masks.",
+                    "cardIndex": 91
+                },
+                {
+                    "Name":"Wheat Myth",
+                    "Description" :"You don't know how, but you managed to convince your friend that the wheat is a gift from the aliens.",
+                    "cardIndex": 7
+                },
+                {
+                    "Name": "Time Loop",
+                    "Description": "You are stuck in a time loop, you try to escape, you don't know what to do.",
+                    "cardIndex": 97
+                },
+                {
+                    "Name": "Texas Holdem Alien",
+                    "Description" : "You meet an alien, after a little talks, the alien invite you to a poker game, poker is galaxy wide knows.",
+                    "cardIndex": 3
+                },
+                {
+                    "Name": "Reptilian Pizza Hut",
+                    "Description": "The Reptilians invites you to eat some pizza, but when the pizzas arrives, one of them eats the delivery guy, at least wasn't me.",
+                    "cardIndex": 37
+                },
+                {
+                    "Name": "Secret Code",
+                    "Description": "You find a secret code in a book, you try to decode it, you end up with a message from the future.",
+                    "cardIndex": 6
+                },
+                {
+                    "Name": "Weird Traveler",
+                    "Description" : "A traveler approach you telling you that he is from the future, you don't believe him, you see him each day after that.",
+                    "cardIndex": 28
+                },
+                {
+                    "Name": "Matrix",
+                    "Description": "People on internet are talking about all the things around us are fake, you don't believe them. After few days you saw a cyber Pidgeon",
+                    "cardIndex": 65
+                },
+                {
+                    "Name": "5G Conspiracy",
+                    "Description": "You are convinced that 5G is a conspiracy to control the world, and when you talk about that your neauralink starts to make weird noises.",
+                    "cardIndex": 33
+                },
+                {
+                    "Name": "Secret Government",
+                    "Description": "You are convinced that the government is hiding something, you start a protest, you end up being arrested.",
+                    "cardIndex": 46
+                },
+                {
+                    "Name": "Secret Base",
+                    "Description": "You discover a secret base, you try to enter, you end up being chased by guards.",
+                    "cardIndex": 70
+                },
+                {
+                    "Name": "Area51 Playtest",
+                    "Description": "You are invited to a playtest of a new game set in Area 51, you accept,was pretty funny.",
+                    "cardIndex": 2
+                },
+                {
+                    "Name" : "Finland",
+                    "Description": "Your friend betted that the Finland didn't exist, you start a trip to find it, you end up in a place called 'Finland', but you are not sure if is the real one.",
+                    "cardIndex": 38
+                },
+                {
+                    "Name": "Cern",
+                    "Description": "You are convinced that Cern is a secret base for aliens, you try to enter, you found them",
+                    "cardIndex": 16
+                },
+                {
+                    "Name":"Vatican City Stargate",
+                    "Description": "You heard that the Vatican City has a stargate, you try to find it, you end up in a room with a lot of books.",
+                    "cardIndex": 15
+                },
+                {
+                    "Name": "Shadow",
+                    "Description" : "You mock your friend, which insist there is always someone in his shadows, after a while you see the shadow blinking.",
+                    "cardIndex" : 98
+                },
+                {
+                    "Name": "Tinfoil Hat Upgrade",
+                    "Description": "You upgraded your tinfoil hat to 5G-proof. Your phone stopped working and so did your toaster.",
+                    "cardIndex": 1
+                  },
+                  {
+                    "Name": "Invisible Dog",
+                    "Description": "You walk an invisible dog to prove the government hides animals. Someone steals the leash.",
+                    "cardIndex": 4
+                  },
+                  {
+                    "Name": "Quantum Toast",
+                    "Description": "Your toaster creates bread from another timeline. It tastes like regret.",
+                    "cardIndex": 13
+                  },
+                  {
+                    "Name": "Anti-Gravity Socks",
+                    "Description": "You buy anti-gravity socks online. You float for 3 seconds then fall on a drone.",
+                    "cardIndex": 17
+                  },
+                  {
+                    "Name": "Wormhole in Closet",
+                    "Description": "Your closet opens to another dimension. You lose 6 socks and your cat.",
+                    "cardIndex": 18
+                  },
+                  {
+                    "Name": "Moon Landing Denial",
+                    "Description": "You loudly claim the moon landing was fake. NASA invites you over. You never return.",
+                    "cardIndex": 19
+                  },
+                  {
+                    "Name": "AI Overlord Fan Club",
+                    "Description": "You join a fan club for AI overlords. Your computer starts demanding respect.",
+                    "cardIndex": 22
+                  },
+                  {
+                    "Name": "Chemtrail Sniff Test",
+                    "Description": "You try to sniff chemtrails for science. You wake up speaking fluent binary.",
+                    "cardIndex": 29
+                  },
+                  {
+                    "Name": "Bigfoot Selfie",
+                    "Description": "You take a selfie with Bigfoot. The picture is blurry and now your phone’s missing.",
+                    "cardIndex": 30
+                  },
+                  {
+                    "Name": "Microwave Listener",
+                    "Description": "You believe microwaves are listening devices. You tell yours a secret. It beeps three times.",
+                    "cardIndex": 31
+                  },
+                  {
+                    "Name": "Eternal Zoom Call",
+                    "Description": "You join a mysterious Zoom call. It is a Pentagon.",
+                    "cardIndex": 32
+                  },
+                  {
+                    "Name": "Flat Mars Society",
+                    "Description": "You create a group to prove Mars is flat. Elon Musk blocks you.",
+                    "cardIndex": 34
+                  },
+                  {
+                    "Name": "Reverse Mind Control",
+                    "Description": "You wear copper bracelets to block mind control. You start controlling your neighbor’s Roomba.",
+                    "cardIndex": 35
+                  },
+                  {
+                    "Name": "Third Eye Infection",
+                    "Description": "You open your third eye too fast. It gets infected by cosmic dust.",
+                    "cardIndex": 36
+                  }
+            ]
+        }
+    ]
+}

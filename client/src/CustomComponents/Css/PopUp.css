@@ -1,0 +1,224 @@
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-content {
+    background: white;
+    border-radius: 12px;
+    width: 600px;
+    height: 500px; 
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 2px solid #f0f0f0;
+    background: #f8f9fa;
+    border-radius: 12px 12px 0 0;
+}
+
+.popup-header h2 {
+    margin: 0;
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #666;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+    background: #e9ecef;
+    color: #333;
+}
+
+.popup-stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.stat-item {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.stat-number {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+}
+
+.stat-number.correct {
+    color: #28a745;
+}
+
+.stat-number.wrong {
+    color: #dc3545;
+}
+.guess-result.Initial {
+    color: #347fc0;
+}
+.guess-result.correct {
+    color: #0fbc5d;
+}
+.guess-result.wrong {
+    color: #c10303;
+}
+.stat-label {
+    font-size: 14px;
+    color: #666;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.popup-body {
+    flex: 1;
+    padding: 20px 25px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+}
+
+.popup-body h3 {
+    margin: 0 0 15px 0;
+    color: #333;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    flex-shrink: 0; 
+}
+
+.cards-container {
+    flex: 1;
+    max-height: 200px;
+    overflow-y: auto;  
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    background: #fff;
+    min-height: 0; 
+}
+
+.card-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background-color 0.2s ease;
+    min-height: 50px; 
+}
+
+.card-row:last-child {
+    border-bottom: none;
+}
+
+.card-row:hover {
+    background-color: #f8f9fa;
+}
+
+.card-name {
+    font-weight: bold;
+    color: #333;
+    font-size: 16px;
+    text-align: left; 
+    flex: 1;
+    margin-right: 15px;
+}
+
+.guess-result {
+    font-weight: bold;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    text-align: center;
+    min-width: 80px;
+    flex-shrink: 0; 
+}
+
+.cards-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.cards-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.cards-container::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+}
+
+.cards-container::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+.card-row {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background-color 0.2s ease;
+    min-height: 70px; 
+}
+
+.card-img {
+    width: 70px;
+    height: 70px;
+    object-fit: scale-down;
+    border-radius: 4px;
+    margin-right: 15px;
+    border: 1px solid #ddd;
+    flex-shrink: 0; 
+}
+
+.card-name {
+    font-weight: bold;
+    color: #333;
+    font-size: 16px;
+    flex: 1;
+    text-align: left;
+    margin-right: 15px;
+}
+
+.guess-result {
+    font-weight: bold;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    text-align: center;
+    min-width: 80px;
+    flex-shrink: 0;
+}

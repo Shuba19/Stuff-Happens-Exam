@@ -1,0 +1,12 @@
+
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .cursive {
+      font-family: "Brush Script MT", cursive;
+      font-style: oblique;
+      font-size: 100px;
+    }
+  </style>
+  <text x="50%" y="45%" text-anchor="middle" fill="red" class="cursive">S</text>
+  <text x="50%" y="85%" text-anchor="middle" fill="blue" class="cursive">H</text>
+</svg>
